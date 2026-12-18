@@ -52,7 +52,7 @@ selenium-java-testng-framework
 
 ```bash
 # Clone the project
-git clone https://github.com/<your-username>/selenium-java-testng-framework.git
+git clone https://github.com/avina11/selenium-java-testng-framework.git
 cd selenium-java-testng-framework
 
 # Run all tests (Chrome window opens)
